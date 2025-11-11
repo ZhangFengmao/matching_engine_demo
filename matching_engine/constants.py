@@ -1,0 +1,22 @@
+# 常量定义
+
+# 订单类型
+ORDER_TYPE_LIMIT = "LIMIT"    # 限价单
+ORDER_TYPE_MARKET = "MARKET"  # 市价单
+
+# 订单方向
+SIDE_BUY = "BUY"    # 买入
+SIDE_SELL = "SELL"  # 卖出
+
+# 订单状态
+ORDER_STATUS_NEW = "NEW"            # 新建订单
+ORDER_STATUS_PARTIALLY_FILLED = "PARTIALLY_FILLED"  # 部分成交
+ORDER_STATUS_FILLED = "FILLED"      # 完全成交
+ORDER_STATUS_CANCELLED = "CANCELLED"  # 已取消
+ORDER_STATUS_REJECTED = "REJECTED"  # 被拒绝
+
+# 价格精度（用于浮点数比较）
+PRICE_PRECISION = 1e-8
+
+# 默认交易对
+DEFAULT_SYMBOL = "ASTER/USDT"
